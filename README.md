@@ -20,6 +20,14 @@ A few rules keep it from becoming a way to climb:
 
 Only the driver (the first passenger) can hop by default. Jump is read from the server's player input event, which a vanilla client sends, so no client mod is needed and there is no per-move listener.
 
+## Install
+
+Download `Skipjack-0.1.0.jar` from [Releases](https://github.com/ExtantApe/Skipjack/releases), put it in your server's `plugins/` folder and restart. It needs Paper 26.1 or newer and Java 25.
+
+## Commands
+
+None. Players hop by pressing jump in a boat.
+
 ## Settings
 
 In `plugins/Skipjack/config.yml`. Values outside the safe range are moved to the nearest limit, and a warning goes to the console.
